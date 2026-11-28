@@ -26,7 +26,9 @@ An interactive timeline slider filtering all dashboard metrics between 02-01-202
 
 Natural Language Q&A Panel (Top Left): An interactive AI search box with pre-built starter prompts ("count regions", "most recent data", "average unit sold", "sort data by city") allowing users to type custom questions and generate instant visuals.
 
-Brand Performance Matrix Table (Top Right): A comprehensive breakdown of all six beverage brands featuring conditional data bars for Total Sales (led by Coca-Cola at $1,923,053 and Dasani Water at $1,639,063), alongside Units Sold, Avg Price per Unit ($0.48 overall), Operating Profit, and Avg Operating Margin (37% overall).Operating Profit Analysis – Key Influencers (Bottom Left): An AI-driven visual analyzing what causes Operating Profit to increase—revealing that when the brand is Coca-Cola, average operating profit increases by 501.3, and when it is Dasani Water, it increases by 214.9 (well above the overall average of 728.73).
+Brand Performance Matrix Table (Top Right): A comprehensive breakdown of all six beverage brands featuring conditional data bars for Total Sales (led by Coca-Cola at $1,923,053 and Dasani Water at $1,639,063), alongside Units Sold, Avg Price per Unit ($0.48 overall), Operating Profit, and Avg Operating Margin (37% overall).
+
+Operating Profit Analysis with Key Influencers (Bottom Left): An AI-driven visual analyzing what causes Operating Profit to increase—revealing that when the brand is Coca-Cola, average operating profit increases by 501.3, and when it is Dasani Water, it increases by 214.9 (well above the overall average of 728.73).
 
 Sales by US States Shape Map (Bottom Right): A choropleth map of the United States visualizing the sum of total sales and units sold by state, highlighting strong coastal and southern markets such as California, Texas, Florida, and New York.
 
